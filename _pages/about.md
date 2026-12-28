@@ -30,4 +30,4 @@ I am a temporary teaching and research assistant (ATER) in mathematics at [MAP5]
 
 I completed my PhD under the supervision of [Joan Alexis Glaunès](https://helios2.mi.parisdescartes.fr/~glaunes/).
 
-My current work focuses on the study of geometric and analytic properties of nonlinear Lebesgue spaces as well as the construction of metrics that account for the action of diffeomorphism groups on these spaces, with applications in shape analysis for medical images.
+My current research focuses on the geometric and analytic properties of nonlinear Lebesgue spaces and on the construction of metrics that account for the action of a group of deformations on these spaces, with applications to shape analysis in medical imaging.
