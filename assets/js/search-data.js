@@ -22,6 +22,9 @@ ninja.data = [{
           section: "News",},{id: "news-the-paper-nonlinear-lebesgue-spaces-dense-subspaces-completeness-and-separability-co-authored-with-alain-trouvé-is-now-published-online-in-the-journal-of-mathematical-analysis-and-applications",
           title: 'The paper Nonlinear Lebesgue spaces: Dense subspaces, completeness and separability, co-authored with Alain...',
           description: "",
+          section: "News",},{id: "news-i-successfully-defended-my-phd-thesis",
+          title: 'I successfully defended my PhD thesis!',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
